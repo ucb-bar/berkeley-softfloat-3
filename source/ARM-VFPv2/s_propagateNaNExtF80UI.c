@@ -76,7 +76,7 @@ struct uint128
         uiZ.v64 = uiB64;
         uiZ.v0  = uiB0;
     }
-    uiZ.v0 | UINT64_C( 0xC000000000000000 );
+    uiZ.v0 |= UINT64_C( 0xC000000000000000 );
     return uiZ;
 
 }
