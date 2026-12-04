@@ -392,7 +392,7 @@ void
 | four 32-bit elements that concatenate in the platform's normal endian order
 | to form a 128-bit floating-point value.
 *----------------------------------------------------------------------------*/
-#define softfloat_f128MToCommonNaN( aWPtr, zPtr ) do { (zPtr)->_unused = 0; if ( ! ((aWPtr)[indexWordHi( 4 )] & UINT64_C( 0x0000800000000000 )) ) softfloat_raiseFlags( softfloat_flag_invalid ); } while (0)
+#define softfloat_f128MToCommonNaN( aWPtr, zPtr ) do { (zPtr)->_unused = 0; if ( ! ((aWPtr)[indexWordHi( 4 )] & UINT32_C( 0x00008000 )) ) softfloat_raiseFlags( softfloat_flag_invalid ); } while (0)
 
 /*----------------------------------------------------------------------------
 | Converts the common NaN pointed to by 'aPtr' into a 128-bit floating-point
