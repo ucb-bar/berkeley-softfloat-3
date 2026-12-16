@@ -52,7 +52,7 @@ void softfloat_bf16UIToCommonNaN( uint_fast16_t uiA, struct commonNaN *zPtr )
         softfloat_raiseFlags( softfloat_flag_invalid );
     }
     zPtr->sign = uiA>>15;
-    zPtr->v64  = (uint_fast64_t) uiA<<56;
+    zPtr->v64  = (uint_fast64_t) uiA<<57;
     zPtr->v0   = 0;
 
 }
